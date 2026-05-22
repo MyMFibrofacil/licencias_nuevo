@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "updated_at": "2026-05-22T18:16:43.488250+00:00",
+  "users": {
+    "U01": {
+      "payload": "eyJjbGllbnRfaWQiOiJVMDEiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTIyVDE4OjE2OjQzLjQ4NzI1MyswMDowMCIsIm5vdGUiOiJEb2pvIERTIiwic3RhdHVzIjoiYWN0aXZlIn0=",
+      "signature": "VE3ccQ+SpwkF5Nu7LxTCwHRhVEJMr+lCpIQTixJNWLtThkatZh1bA2WOYgFTLQHzSu4okmn5E7AyHsbocc8pBw==",
+      "note": "Dojo DS"
+    },
+    "U02": {
+      "payload": "eyJjbGllbnRfaWQiOiJVMDIiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTIyVDE4OjE2OjQzLjQ4NzI1MyswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDIiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
+      "signature": "nJYENZ2Y4H2dhx4ab16pMw+dupYiqpNx4zIQQ8FPHaaRMlDDPrLaBxyIff0xKiltCRI2tc3BkTnclqS3/EDTDQ==",
+      "note": "Usuario 2"
+    },
+    "U03": {
+      "payload": "eyJjbGllbnRfaWQiOiJVMDMiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTIyVDE4OjE2OjQzLjQ4NzI1MyswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDMiLCJzdGF0dXMiOiJhY3RpdmUifQ==",
+      "signature": "c8YsHKNyJS1pOXbIKj5lbfINMvSYkJqheLWTP4lVEMKtDphEcqDuzKaHneUs/FYhHRHZctQfcq68r0MIJBUXDw==",
+      "note": "Usuario 3"
+    },
+    "U04": {
+      "payload": "eyJjbGllbnRfaWQiOiJVMDQiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTIyVDE4OjE2OjQzLjQ4NzI1MyswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDQiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
+      "signature": "vgQ0Tk/s4Vz4PnryySMEy7qahWW451ZBbpNLLRL1Vuyt/uPy020kM7+ksqKJ4mrzhFsCdCgRbp8YE9SFBE5gAg==",
+      "note": "Usuario 4"
+    },
+    "U05": {
+      "payload": "eyJjbGllbnRfaWQiOiJVMDUiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTIyVDE4OjE2OjQzLjQ4NzI1MyswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDUiLCJzdGF0dXMiOiJhY3RpdmUifQ==",
+      "signature": "RJA67QqE2GUfVhlAT+6F/txrNjIAXas3uK+hgHrhnu1hQuCKfCsx1Qg/ved9Zkq54DoKVH4KVR8oBRZA9P6SCQ==",
+      "note": "Usuario 5"
+    }
+  }
+}
