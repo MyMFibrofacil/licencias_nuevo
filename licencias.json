@@ -1,31 +1,31 @@
 {
   "version": 2,
   "timezone": "America/Argentina/Buenos_Aires",
-  "updated_at": "2026-05-26T17:34:27.844010+00:00",
+  "updated_at": "2026-06-03T17:50:08.428834+00:00",
   "users": {
     "U01": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDEiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTI2VDE3OjM0OjI3Ljg0NDAxMCswMDowMCIsIm5vdGUiOiJEb2pvIERTIiwic3RhdHVzIjoiYWN0aXZlIn0=",
-      "signature": "zi/7VtSsQbuZbK0PpfFuzYOHK6wX6q0RQBd+VDECjCTUElVIU5M7dQZTmrLmpL9GjDooSwdSYnky38eBZ/GABw==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDEiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJEb2pvIERTIiwic3RhdHVzIjoiYWN0aXZlIn0=",
+      "signature": "MS3z0UMRgLnzwHWdtGhwOfqvmaugq55SxjHwfcPyFPU+OZHpWm/vPYU46nSXQDpTqaFifRuzLKo8IWMUmJ6DBw==",
       "note": "Dojo DS"
     },
     "U02": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDIiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTI2VDE3OjM0OjI3Ljg0NDAxMCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDIiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
-      "signature": "VfqKlygnjl3UTPKb0m4r5AiG+qTv63R5YQYqT2rtLhV3c5qNH14tKMCQ5MAk2vo1gk3LyLocUiJEYsMyCzbTAg==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDIiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDIiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
+      "signature": "Jkl2aIuqDcq2D0c59y0x2gEz5LXfUMIu4n393IYCpRY3dJqFwvWh7kpimrzr7k3iR51+LaT39wf8k772XSixCQ==",
       "note": "Usuario 2"
     },
     "U03": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDMiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTI2VDE3OjM0OjI3Ljg0NDAxMCswMDowMCIsIm5vdGUiOiJPcmcgUGFsbGV0IE15TSIsInN0YXR1cyI6ImRpc2FibGVkIn0=",
-      "signature": "aunk0Wwq9V5Z+j2O7FJDBEp5VQSbvcYHZnnDn2YfzMa6fHke9C1rwzmc3jjjuTiJAAds+0segHoo5F+kRxsrBQ==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDMiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJPcmcgUGFsbGV0IE15TSIsInN0YXR1cyI6ImFjdGl2ZSJ9",
+      "signature": "x0PnRU9bvSRQwWMohHq4RdkS18OOLB9nN/q6ECbz/i5z8Ro3pLXXMV8iVWrer98naFkB+R4XU3rJ5vtW4jyDAA==",
       "note": "Org Pallet MyM"
     },
     "U04": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDQiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTI2VDE3OjM0OjI3Ljg0NDAxMCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDQiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
-      "signature": "6Vd+fce05n7GiBHYQbeY9ACJKnnIPrk6Ia106iimVQ8tPX6F5bNpUpYt4IHKkkhK8RqKYsNUS8o4v0ZM8cKPBw==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDQiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDQiLCJzdGF0dXMiOiJkaXNhYmxlZCJ9",
+      "signature": "ZbjrMqADFZv8Mm/gnrR/LuePWrGJm19jy4gHzeG/dZCp1Byadj1Ud4VLbJo8ukctfbv8K/1mOiAiXzMVIK1YDQ==",
       "note": "Usuario 4"
     },
     "U05": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDUiLCJpc3N1ZWRfYXQiOiIyMDI2LTA1LTI2VDE3OjM0OjI3Ljg0NDAxMCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDUiLCJzdGF0dXMiOiJhY3RpdmUifQ==",
-      "signature": "CfB7wViD45rG1eCD78EmvSkGzQ3pJEoO83VEiXgEhkl1MMSkcbumNSQaSAmZBGcb6r75FRazC3ZU5tyid0xPDg==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDUiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJVc3VhcmlvIDUiLCJzdGF0dXMiOiJhY3RpdmUifQ==",
+      "signature": "tA1PAQ0uyrPI39Hn/0bvSvThYey5XcHBWJaXmugHteYWETIjpCdosY7HvB86CDyQinn+1reDUBzRWJIGMuZrCQ==",
       "note": "Usuario 5"
     }
   }
