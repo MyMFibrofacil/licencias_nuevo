@@ -1,7 +1,7 @@
 {
   "version": 2,
   "timezone": "America/Argentina/Buenos_Aires",
-  "updated_at": "2026-12-17T16:50:36.991370+00:00",
+  "updated_at": "2026-12-17T16:57:26.862741+00:00",
   "users": {
     "U01": {
       "payload": "eyJjbGllbnRfaWQiOiJVMDEiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTAzVDE3OjUwOjA4LjQyODgzNCswMDowMCIsIm5vdGUiOiJEb2pvIERTIiwic3RhdHVzIjoiYWN0aXZlIn0=",
@@ -14,8 +14,8 @@
       "note": "Usuario 2"
     },
     "U03": {
-      "payload": "eyJjbGllbnRfaWQiOiJVMDMiLCJpc3N1ZWRfYXQiOiIyMDI2LTEyLTE3VDE2OjUwOjM2Ljk5MTM3MCswMDowMCIsIm5vdGUiOiJNeU0gXHUwMGI3IE1cdTAwZTFxdWluYSAxIiwic3RhdHVzIjoiZGlzYWJsZWQifQ==",
-      "signature": "pZMvE5ZV1Uzb9t9NRQXVr/cUS6r0IdUay55iJE0Vwt3MR6keKFoUP4reElVEPTutJuQoFTfv2IBU5wUyLF1JCg==",
+      "payload": "eyJjbGllbnRfaWQiOiJVMDMiLCJpc3N1ZWRfYXQiOiIyMDI2LTEyLTE3VDE2OjU3OjI2Ljg2Mjc0MSswMDowMCIsIm5vdGUiOiJNeU0gXHUwMGI3IE1cdTAwZTFxdWluYSAxIiwic3RhdHVzIjoiYWN0aXZlIn0=",
+      "signature": "aHsv995aGpMKAzLc2OALUWMw0nI6u9AWCh11lB1O93KO3Om4X01pZ0Nueni4oKrO89O4wS67nFLEi5immP9UAw==",
       "note": "MyM \u00b7 M\u00e1quina 1"
     },
     "U04": {
@@ -30,7 +30,7 @@
     }
   },
   "organizador": {
-    "payload": "ewogICJraW5kIjogIm9yZ2FuaXphZG9yLXB1ZXN0b3MtdjEiLAogICJhY2NvdW50cyI6IHsKICAgICJDMDEiOiB7CiAgICAgICJuYW1lIjogIk15TSIsCiAgICAgICJxdW90YSI6IDEsCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIiwKICAgICAgIm1hY2hpbmVzIjogewogICAgICAgICJVMDMiOiB7CiAgICAgICAgICAibmFtZSI6ICJNXHUwMGUxcXVpbmEgMSIsCiAgICAgICAgICAic3RhdHVzIjogInBhdXNlZCIKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9Cn0=",
-    "signature": "xk4bPyQkj8gOvR40UsKGhr70INVNhBM3xCxp3VISGf2VwOe/RMjNG8Xbl+h2hk9CGGiy8CiX3WhlvMw88dpwCw=="
+    "payload": "ewogICJraW5kIjogIm9yZ2FuaXphZG9yLXB1ZXN0b3MtdjEiLAogICJhY2NvdW50cyI6IHsKICAgICJDMDEiOiB7CiAgICAgICJuYW1lIjogIk15TSIsCiAgICAgICJxdW90YSI6IDEsCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIiwKICAgICAgIm1hY2hpbmVzIjogewogICAgICAgICJVMDMiOiB7CiAgICAgICAgICAibmFtZSI6ICJNXHUwMGUxcXVpbmEgMSIsCiAgICAgICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9Cn0=",
+    "signature": "XzlnKO5LoqV3RRk5+vkW8P+KxF0S2V1gjKajkK9ILyMQ7EIlbBWFBNFjFZxmlhM/Kfc4wPpybams5RHrccSlBQ=="
   }
 }
